@@ -1,0 +1,39 @@
+/*
+all these queries have been used and results stored in
+253598809 
+
+/* s */
+SELECT * 
+FROM "DatalakeStorage_Cleansed".gcss.shipment as s
+WHERE instance_id = 'DUVIS79552ALB' // works
+
+
+
+/* sv */
+SELECT * 
+FROM "DatalakeStorage_Cleansed".gcss."shipment_version" as sv
+WHERE sv.instance_id = 'QX3IS79552ALB' // hit, works shipment_id
+
+/* sp */
+SELECT *  
+FROM "DatalakeStorage_Cleansed".gcss."shipment_party" as sp
+WHERE sp.fk_shipment_version = 'QX3IS79552ALB' // hit multiple, works shipment_id
+
+/* prt */
+SELECT prt.instance_id, prt.name 
+FROM "DatalakeStorage_Cleansed".gcss."party_role_type" as prt
+--WHERE prt.name = 'Shipper' // works, table
+
+
+/* sr */
+SELECT * 
+FROM "DatalakeStorage_Cleansed".gcss."shipment_reference" AS sr
+WHERE sr.fk_entity_type_reference_type = '1' 
+AND sr.reference_string = '253598809' // 
+
+# expected result to include
+WHERE sp.fk_shipment_version = 'QX3IS79552ALB
+
+Expected result
+| sp.fk_shipment_version  | prt.name | ref.reference_string |
+| QX3IS79552ALB       | Shipper |     0449A   |

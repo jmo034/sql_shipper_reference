@@ -1,0 +1,83 @@
+{"instance_id":"33           ","name":"Demurrage Invoice Party"}
+{"instance_id":"29           ","name":"Inward Document Owner"}
+{"instance_id":"4            ","name":"Consignee"}
+{"instance_id":"14           ","name":"Invoice Party"}
+{"instance_id":"35           ","name":"Supplier"}
+{"instance_id":"7            ","name":"Allocation Owner"}
+{"instance_id":"26           ","name":"Credit Party"}
+{"instance_id":"5            ","name":"First Notify Party"}
+{"instance_id":"39           ","name":"Switched Consignee"}
+{"instance_id":"6            ","name":"Additional Notify Party"}
+{"instance_id":"36           ","name":"House Shipper"}
+{"instance_id":"12           ","name":"Inward Customs Broker"}
+{"instance_id":"13           ","name":"Contractual Carrier's Inward Agent"}
+{"instance_id":"1            ","name":"Booked By"}
+{"instance_id":"38           ","name":"Switched Shipper"}
+{"instance_id":"32           ","name":"Lawful (B/L) Holder"}
+{"instance_id":"31           ","name":"Release to Party"}
+{"instance_id":"11           ","name":"Outward Customs Broker"}
+{"instance_id":"15           ","name":"Outward Forwarder"}
+{"instance_id":"28           ","name":"Outward Document Owner"}
+{"instance_id":"34           ","name":"Detention Invoice Party"}
+{"instance_id":"44           ","name":"Price Owner"}
+{"instance_id":"16           ","name":"Inward Forwarder"}
+{"instance_id":"25           ","name":"Contractual Carrier's Outward Agent"}
+{"instance_id":"37           ","name":"House Consignee"}
+{"instance_id":"45           ","name":"Named Account Customer"}
+{"instance_id":"27           ","name":"Product Owner"}
+{"instance_id":"40           ","name":"Doc Shipper"}
+{"instance_id":"2            ","name":"Contractual Customer"}
+{"instance_id":"22           ","name":"Transport Document Receiver"}
+{"instance_id":"3            ","name":"Shipper"}
+{"instance_id":"41           ","name":"Doc Consignee"}
+{"instance_id":"46           ","name":"Export Deal Owner"}
+{"instance_id":"47           ","name":"Import Deal Owner"}
+{"instance_id":"31           ","name":"Release to Party"}
+{"instance_id":"49           ","name":"Import Detention Payer"}
+{"instance_id":"48           ","name":"Import Demurrage Payer"}
+{"instance_id":"50","name":"Cargo Insurance Policy Holder"}
+{"instance_id":"50           ","name":"Cargo Insurance Policy Holder"}
+{"instance_id":"49","name":"Import Detention Payer"}
+{"instance_id":"49","name":"Import Detention Payer"}
+{"instance_id":"48","name":"Import Demurrage Payer"}
+{"instance_id":"4","name":"Consignee"}
+{"instance_id":"41","name":"Doc Consignee"}
+{"instance_id":"48","name":"Import Demurrage Payer"}
+{"instance_id":"26","name":"Credit Party"}
+{"instance_id":"41","name":"Doc Consignee"}
+{"instance_id":"26","name":"Credit Party"}
+{"instance_id":"14","name":"Invoice Party"}
+{"instance_id":"39","name":"Switched Consignee"}
+{"instance_id":"4","name":"Consignee"}
+{"instance_id":"39","name":"Switched Consignee"}
+{"instance_id":"14","name":"Invoice Party"}
+{"instance_id":"41","name":"Doc Consignee"}
+{"instance_id":"4","name":"Consignee"}
+{"instance_id":"48","name":"Import Demurrage Payer"}
+{"instance_id":"39","name":"Switched Consignee"}
+{"instance_id":"4","name":"Consignee"}
+{"instance_id":"48","name":"Import Demurrage Payer"}
+{"instance_id":"14","name":"Invoice Party"}
+{"instance_id":"41","name":"Doc Consignee"}
+{"instance_id":"14","name":"Invoice Party"}
+{"instance_id":"26","name":"Credit Party"}
+{"instance_id":"49","name":"Import Detention Payer"}
+{"instance_id":"39","name":"Switched Consignee"}
+{"instance_id":"26","name":"Credit Party"}
+{"instance_id":"49","name":"Import Detention Payer"}
+{"instance_id":"14","name":"Invoice Party"}
+{"instance_id":"48","name":"Import Demurrage Payer"}
+{"instance_id":"39","name":"Switched Consignee"}
+{"instance_id":"4","name":"Consignee"}
+{"instance_id":"49","name":"Import Detention Payer"}
+{"instance_id":"26","name":"Credit Party"}
+{"instance_id":"41","name":"Doc Consignee"}
+{"instance_id":"26","name":"Credit Party"}
+{"instance_id":"41","name":"Doc Consignee"}
+{"instance_id":"14","name":"Invoice Party"}
+{"instance_id":"48","name":"Import Demurrage Payer"}
+{"instance_id":"39","name":"Switched Consignee"}
+{"instance_id":"49","name":"Import Detention Payer"}
+{"instance_id":"4","name":"Consignee"}
+{"instance_id":"52","name":"Buyer"}
+{"instance_id":"51","name":"Seller"}
